@@ -1,0 +1,22 @@
+@ApiEmpleado_HostAddress = http://localhost:5001
+
+GET {{ApiEmpleado_HostAddress}}/empleados
+Accept: application/json
+
+###
+
+GET {{ApiEmpleado_HostAddress}}/empleados/1
+Accept: application/json
+
+###
+
+POST {{ApiEmpleado_HostAddress}}/empleados
+Content-Type: application/json
+
+{
+  "cedula": "2222222222",
+  "nombres": "Maria",
+  "apellidos": "Perez"
+}
+
+###
